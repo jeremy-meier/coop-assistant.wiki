@@ -1,4 +1,4 @@
-1. Linear actuator to open/close door
+1. Linear actuator to open/close door (Motor Drive?)
 2. LCD screen for configuration 
 3. Timer for fixed open/close time
 4. Light sensor for dawn/dusk opening, with offset minutes
@@ -8,6 +8,7 @@
 7. Manual open/close switch on coop exterior.
 8. How to deal with power outage?
 9. Use captive portal for wifi/mqtt configuration
+9. Enclosure?
 
 MQTT Integration
 1. Use 'Cover' for door 
