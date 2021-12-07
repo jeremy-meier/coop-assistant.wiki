@@ -13,3 +13,9 @@
 
 **Cover**
 * Chicken Door (door)
+
+**Light**
+* Coop Interior Light
+
+**Select**
+* Door Mode - Manual / Daylight
