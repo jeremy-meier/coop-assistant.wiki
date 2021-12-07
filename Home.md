@@ -1,12 +1,14 @@
 ## Home Assistant Entities
+**Entity Types in Bold** (Device class shown in parenthesis)
 **Sensor**
-* Temperature
-* Humidity
-* Illuminance
+* Temperature (temperature)
+* Humidity (humidity)
+* Illuminance (illuminance)
 
 **Binary Sensor**
-* Main Door
-* Nesting Box Lid
+* Main Door (door)
+* Nesting Box Lid (door)
+* Status (problem)
 
 **Cover**
-* Chicken Door
+* Chicken Door (door)
