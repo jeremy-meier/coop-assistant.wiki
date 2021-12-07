@@ -1,5 +1,6 @@
 ## Home Assistant Entities
 **Entity Types in Bold** (Device class shown in parenthesis)
+
 **Sensor**
 * Temperature (temperature)
 * Humidity (humidity)
