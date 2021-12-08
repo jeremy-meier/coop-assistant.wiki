@@ -22,3 +22,6 @@
 
 **Number**
 * Door Setpoint - Illuminance when door opens/closes
+
+Current Based Cover
+Current Sense: https://www.ti.com/product/INA220
