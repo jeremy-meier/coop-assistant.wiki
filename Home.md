@@ -19,3 +19,6 @@
 
 **Select**
 * Door Mode - Manual / Daylight
+
+**Number**
+* Door Setpoint - Illuminance when door opens/closes
