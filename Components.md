@@ -18,6 +18,12 @@ The current based cover in ESPHome requires a measurement of the current passing
 ## Chicken Door Motor Drive
 The [HIP4082](https://www.renesas.com/us/en/document/dst/hip4082-datasheet) is used to provide a PWM motor drive for the chicken door.  While the linear actuator initially used with this project is relatively slow moving, the PWM option does provide the ability to control the speed at which the door closes to avoid crushing your chickens.  The HIP4082 drives the four MOSFETs of the H-bridge. Current shunts in the (R26 and R27 on the RevA PCB) allow monitoring of current through each of the two legs of the bridge.  In order for the ADS1115 to measure average current in each leg, the voltage across the shunt passes through a low pass filter before being measured by the ADC.
 
+## Temperature/Humidity Sensor
+I had a number of these DHT22 temperature + humidity sensors lying around, so I used them.  I'm sure there are other options you could connect up to the I2C bus used by other parts of the Coop Assistant and save the pin currently used by the DHT's one wire digital communication protocol.
+
+## Ambient Light Sensor
+The [VEML7700](https://www.vishay.com/optical-sensors/list/product-84286/) was selected as an ambient light sensor because it uses the I2C protocol already being used by other parts on the Coop Assistant and it can directly provide Lux measurements.  Although not yet supported in ESPHome, there is an Arduino C++ library available for the sensor.  Due to the way the sensor operates, [an alternate library](https://github.com/MojaveTom/Adafruit_VEML7700) was selected for use with this project that implements the auto ranging logic recommended in the datasheet for this part.  A small wrapper for this library was written to support the sensor in ESPHome (see veml7700_sensor.h).
+
 # Linear Actuator / Chicken Door
 The initial installation used [This cheap actuator from Amazon](https://www.amazon.com/gp/product/B00NM8H5SW/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
 
