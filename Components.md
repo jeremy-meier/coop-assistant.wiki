@@ -26,6 +26,9 @@ The [VEML7700](https://www.vishay.com/optical-sensors/list/product-84286/) was s
 
 The RevA PCB has a provision for an alternate light measurement method using a phototransistor.  The VEML7700 works well enough that the alternate circuit can be removed.
 
+## Coop Light
+A PWM output from the 8266 is used to drive the Coop Light output running at 100Hz.  While the circuit was designed for an [LED strip](https://www.amazon.com/gp/product/B075L4M9BJ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) running along the top of the coop, it should be possible to drive any 12V load using this output depending on the needs of the coop.  The circuit is designed to output up to 1A @ 12V.
+
 # Linear Actuator / Chicken Door
 The initial installation used [This cheap actuator from Amazon](https://www.amazon.com/gp/product/B00NM8H5SW/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
 
