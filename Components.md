@@ -4,7 +4,7 @@ The project is designed to be mounted on a DIN rail inside a coop.  The enclosur
 * [BUD Industries DMB-4774 enclosure](https://www.amazon.com/gp/product/B005UP57E4/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
   * The PCB for this project is designed to exactly fit inside this enclosure. For other applications, you'll likely have to do some modifications.
 * [12V power supply](https://www.amazon.com/gp/product/B00MEKLTKY/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
- * This power supply is DIN rail mountable to make the assembly clean, but any 12V power supply should do, so long as it can output 3A.  Using a different linear actuator may increase power supply requirements.
+  * This power supply is DIN rail mountable to make the assembly clean, but any 12V power supply should do, so long as it can output 3A.  Using a different linear actuator may increase power supply requirements.
 
 # Linear Actuator
 The initial installation used [This cheap actuator from Amazon](https://www.amazon.com/gp/product/B00NM8H5SW/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
