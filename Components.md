@@ -10,3 +10,8 @@ The project is designed to be mounted on a DIN rail inside a coop.  The enclosur
 The initial installation used [This cheap actuator from Amazon](https://www.amazon.com/gp/product/B00NM8H5SW/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
 
 However, the selection of the actuator depends a lot on your application and how your coop is built.  The size of door opening, how far it needs to travel, the amount of effort required to open/close the door all play a factor.  
+
+# Other Sensors
+* For the other door sensors, any 
+* [Coop light LED strip](https://www.amazon.com/gp/product/B075L4M9BJ/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
+  * Really any light that can be powered by 12V output can be used here, keeping output current at or below 1A. These rope lights are super convenient and can be attached with the adhesive to the top of the coop. I don't recommend using the light to extend your hen's egg output.
