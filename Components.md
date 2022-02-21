@@ -9,6 +9,11 @@ The project is designed to be mounted on a DIN rail inside the coop.  The enclos
 # Printed Circuit Board (PCB)
 A custom PCB contains circuitry necessary for interfacing with the microcontroller, driving the motor and coop light.  Rev A of the PCB (attached to this repo) was built, tested, and used in a coop.  There were a few small bugs with Rev A (see Issues queue) which were addressed in Rev B of the PCB (also attached).  However Rev B has never actually been built, so all documentation here will reference the Rev A design.
 
+## ESP8266 Micro
+Supported in ESPHome, and I had several of these lying around.  The PCB is designed such that the 8266 can either be soldered directly, or headers can be used to allow it to be removed later.  The Coop Assistant project utilizes 100% of available I/O on the 8266, so future expansion would require a different device or some sort of logic expansion.  Because of the tight I/O constraints, careful attention must be paid to pullup/down during boot.  [This article](https://randomnerdtutorials.com/esp8266-pinout-reference-gpios/) contains some helpful information about the 8266 its I/O pins.
+
+## ADS1115 Analog to Digital Converter (ADC)
+The current based cover in ESPHome requires a measurement of the current passing through each half of the H-bridge motor drive.  The ADS1115 is well supported in ESPHome and has adequate resolution for measuring this current.  Due to availability of the raw ADS1115 IC, a second option is provided on the PCB for connecting the [Adafruit ADS1115 Module](https://www.adafruit.com/product/1085).  Either will work, but if using the raw IC, be sure to populate the I2C pullups for the bus (the Adafruit module contains built in pullups).
 
 # Linear Actuator / Chicken Door
 The initial installation used [This cheap actuator from Amazon](https://www.amazon.com/gp/product/B00NM8H5SW/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
