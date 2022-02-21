@@ -15,6 +15,9 @@ Supported in ESPHome, and I had several of these lying around.  The PCB is desig
 ## ADS1115 Analog to Digital Converter (ADC)
 The current based cover in ESPHome requires a measurement of the current passing through each half of the H-bridge motor drive.  The ADS1115 is well supported in ESPHome and has adequate resolution for measuring this current.  Due to availability of the raw ADS1115 IC, a second option is provided on the PCB for connecting the [Adafruit ADS1115 Module](https://www.adafruit.com/product/1085).  Either will work, but if using the raw IC, be sure to populate the I2C pullups for the bus (the Adafruit module contains built in pullups).
 
+## Chicken Door Motor Drive
+The [HIP4082](https://www.renesas.com/us/en/document/dst/hip4082-datasheet) is used to provide a PWM motor drive for the chicken door.  While the linear actuator initially used with this project is relatively slow moving, the PWM option does provide the ability to control the speed at which the door closes to avoid crushing your chickens.  The HIP4082 drives the four MOSFETs of the H-bridge. Current shunts in the (R26 and R27 on the RevA PCB) allow monitoring of current through each of the two legs of the bridge.  In order for the ADS1115 to measure average current in each leg, the voltage across the shunt passes through a low pass filter before being measured by the ADC.
+
 # Linear Actuator / Chicken Door
 The initial installation used [This cheap actuator from Amazon](https://www.amazon.com/gp/product/B00NM8H5SW/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
 
