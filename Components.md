@@ -24,6 +24,8 @@ I had a number of these DHT22 temperature + humidity sensors lying around, so I 
 ## Ambient Light Sensor
 The [VEML7700](https://www.vishay.com/optical-sensors/list/product-84286/) was selected as an ambient light sensor because it uses the I2C protocol already being used by other parts on the Coop Assistant and it can directly provide Lux measurements.  Although not yet supported in ESPHome, there is an Arduino C++ library available for the sensor.  Due to the way the sensor operates, [an alternate library](https://github.com/MojaveTom/Adafruit_VEML7700) was selected for use with this project that implements the auto ranging logic recommended in the datasheet for this part.  A small wrapper for this library was written to support the sensor in ESPHome (see veml7700_sensor.h).
 
+The RevA PCB has a provision for an alternate light measurement method using a phototransistor.  The VEML7700 works well enough that the alternate circuit can be removed.
+
 # Linear Actuator / Chicken Door
 The initial installation used [This cheap actuator from Amazon](https://www.amazon.com/gp/product/B00NM8H5SW/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
 
