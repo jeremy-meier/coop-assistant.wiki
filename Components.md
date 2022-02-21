@@ -13,7 +13,7 @@ A custom PCB contains circuitry necessary for interfacing with the microcontroll
 # Linear Actuator / Chicken Door
 The initial installation used [This cheap actuator from Amazon](https://www.amazon.com/gp/product/B00NM8H5SW/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
 
-However, the selection of the actuator depends a lot on your application and how your coop is built.  The size of door opening, how far it needs to travel, the amount of effort required to open/close the door all play a factor.  
+However, the selection of the actuator depends a lot on your application and how your coop is built.  The size of door opening, how far it needs to travel, the amount of effort required to open/close the door all play a factor.  It's even possible you could use a different type of motor or mechanical design to open/close, presuming it operates at 12V.
 
 # Other Sensors
 * [Other Door Sensors](https://www.amazon.com/gp/product/B08FT91C1G/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)
