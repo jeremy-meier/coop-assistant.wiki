@@ -29,6 +29,15 @@ The RevA PCB has a provision for an alternate light measurement method using a p
 ## Coop Light
 A PWM output from the 8266 is used to drive the Coop Light output running at 100Hz.  While the circuit was designed for an [LED strip](https://www.amazon.com/gp/product/B075L4M9BJ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) running along the top of the coop, it should be possible to drive any 12V load using this output depending on the needs of the coop.  The circuit is designed to output up to 1A @ 12V.
 
+## Misc
+The door sensors and local control option utilize five I/O pins.  Each of these has spare pull up and pull down capability, but none of those spares were used.
+
+## +5V Power Supply
+This supply powers the ESP8266.  The supply is designed to output up to 250mA.  This is a really basic Buck topology operating in continuous current mode.  The IC is an older device, but I had a lot of trouble sourcing parts with similar specs.  It relies on a decent ESR in the output cap for stable operation, something I missed on the initial design.  
+
+## +3.3V Power Supply
+Linear supply used as clean power for the ADS1115 ADC. 
+
 # Linear Actuator / Chicken Door
 The initial installation used [This cheap actuator from Amazon](https://www.amazon.com/gp/product/B00NM8H5SW/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
 
