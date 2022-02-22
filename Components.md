@@ -33,10 +33,10 @@ A PWM output from the 8266 is used to drive the Coop Light output running at 100
 The door sensors and local control option utilize five I/O pins.  Each of these has spare pull up and pull down capability, but none of those spares were used.
 
 ## +5V Power Supply
-This supply powers the ESP8266.  The supply is designed to output up to 250mA.  This is a really basic Buck topology operating in continuous current mode.  The IC is an older device, but I had a lot of trouble sourcing parts with similar specs.  It relies on a decent ESR in the output cap for stable operation, something I missed on the initial design.  
+[MIC4575](https://www.microchip.com/en-us/product/MIC4575) based supply powers the ESP8266.  The supply is designed to output up to 250mA.  This is a really basic Buck topology operating in continuous current mode.  The IC is an older device, but I had a lot of trouble sourcing parts with similar specs.  It relies on a decent ESR in the output cap for stable operation, something I missed on the initial design.  
 
 ## +3.3V Power Supply
-Linear supply used as clean power for the ADS1115 ADC. 
+[LP2980](https://www.ti.com/lit/ds/symlink/lp2980-n.pdf?ts=1645487021107)Linear supply used as clean power for the ADS1115 ADC.  Maximum output current 50mA.
 
 # Linear Actuator / Chicken Door
 The initial installation used [This cheap actuator from Amazon](https://www.amazon.com/gp/product/B00NM8H5SW/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
